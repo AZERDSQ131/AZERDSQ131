@@ -10,7 +10,7 @@
 
 **Start Here**
 
-🤖 [Open-Hermes-Bot](https://github.com/AZERDSQ131/Open-Hermes-Bot) — native macOS interface to your Hermes agents: multi-bot chat, groups, tapbacks, @mentions, streaming turns (39 ⭐)
+🤖 [Open-Hermes-Bot](https://github.com/AZERDSQ131/Open-Hermes-Bot) — native macOS interface to your Hermes agents: multi-bot chat, groups, tapbacks, @mentions, streaming turns (48 ⭐)
 
 📱 [Open-Duet](https://github.com/AZERDSQ131/Open-Duet) — open-source mobile shell for your personal agent, running on your Hermes Agent (React Native / Expo)
 
